@@ -1,0 +1,286 @@
+/* Global Reset & Font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1f2937;
+    padding: 16px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #374151;
+}
+
+.nav-link {
+    color: #e5e7eb;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #3b82f6;
+}
+
+.logout-btn {
+    background-color: #ef4444;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #f87171;
+}
+
+/* Page Titles */
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #111827;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 18px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #60a5fa;
+}
+
+.btn-update {
+    background-color: #10b981;
+    color: #fff;
+}
+
+.btn-update:hover {
+    background-color: #34d399;
+}
+
+.btn-delete {
+    background-color: #ef4444;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    background-color: #f87171;
+}
+
+.btn-view {
+    background-color: #6b7280;
+    color: #fff;
+}
+
+.btn-view:hover {
+    background-color: #9ca3af;
+}
+
+.btn-cancel {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+.btn-cancel:hover {
+    background-color: #d1d5db;
+}
+
+/* Forms */
+form {
+    width: 60%;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #374151;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+    transition: all 0.2s;
+}
+
+form input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+    outline: none;
+}
+
+.form-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Employee Controls */
+.employee-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.search-input {
+    padding: 10px 14px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    width: 280px;
+    transition: all 0.2s;
+}
+
+.search-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+}
+
+/* Add Button */
+.add-btn {
+    font-size: 15px;
+    padding: 10px 16px;
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 8px;
+}
+
+.add-btn:hover {
+    background-color: #60a5fa;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+table th {
+    padding: 14px;
+    background-color: #1f2937;
+    color: white;
+    text-align: left;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+}
+
+table td {
+    padding: 12px;
+    background-color: #ffffff;
+    border-bottom: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+table tr:hover td {
+    background-color: #f3f4f6;
+}
+
+table td .btn {
+    margin-right: 6px;
+    font-size: 13px;
+    padding: 6px 10px;
+}
+
+/* Employee Details */
+.details-box {
+    width: 60%;
+    margin: 20px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.details-box p {
+    font-size: 18px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-profile-pic {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media only screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    table th, table td {
+        font-size: 14px;
+    }
+
+    .employee-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-right {
+        margin-top: 10px;
+    }
+}
